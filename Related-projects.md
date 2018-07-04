@@ -1,3 +1,8 @@
+* Redux: [`reduxjs/redux`](https://github.com/reduxjs/redux)
+  * Redux-ORM supports the definition of Redux reducers in `Model` subclasses and through `createReducer(orm)`.
+* Reselect: [`reduxjs/reselect`](https://github.com/reduxjs/reselect)
+  * Redux-ORM supports the definition of selectors which memoize ORM related results automatically (`createSelector`).
+
 ## Examples
 * Official Guide (outdated): [`tommikaikkonen/redux-orm-primer`](https://github.com/tommikaikkonen/redux-orm-primer)
 * React Native App: [`carlesnunez/react-native-weather-app`](https://github.com/carlesnunez/react-native-weather-app)
