@@ -5,6 +5,7 @@
 
 ## Examples
 * Official Guide (outdated): [`tommikaikkonen/redux-orm-primer`](https://github.com/tommikaikkonen/redux-orm-primer)
+* Practical Redux series: [`markerikson/project-minimek`](https://github.com/markerikson/project-minimek)
 * React Native App: [`carlesnunez/react-native-weather-app`](https://github.com/carlesnunez/react-native-weather-app)
 
 ## Extensions
