@@ -10,7 +10,7 @@
 
 ## Extensions
 * React PropTypes: [`tommikaikkonen/redux-orm-proptypes`](https://github.com/tommikaikkonen/redux-orm-proptypes)
-* TypeScript types: [`@types/redux-orm`](`https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/redux-orm`)
+* TypeScript types: [`@types/redux-orm`](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/redux-orm)
 * Angular helpers: [`didomi/redux-orm-angular`](https://github.com/didomi/redux-orm-angular)
 * Factory library that has a Redux-ORM adapter: [`aexmachina/factory-girl`](https://github.com/aexmachina/factory-girl)
   * Redux-ORM Adapter (merged into upstream): [`carlesnunez/factory-girl-redux-orm`](https://github.com/carlesnunez/factory-girl-redux-orm)
